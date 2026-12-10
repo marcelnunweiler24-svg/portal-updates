@@ -1,1 +1,1 @@
-{"version": "3.6.0", "datum": "2026-12-10", "titel": "", "hinweis": "", "wichtig": false}
+{"version": "3.7.1", "datum": "2026-12-10", "titel": "Fehlerbehebung: Chat und Telegram", "hinweis": "Behebt einen Fehler, durch den Chat und Telegram keine Antworten mehr lieferten. Enthält außerdem das Monatslimit für die Vorlesestimme. Bitte zeitnah einspielen.", "wichtig": false}
